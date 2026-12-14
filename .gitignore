@@ -1,0 +1,22 @@
+# Arquivos compilados
+*.dcu
+*.exe
+*.dll
+*.bpl
+*.dcp
+*.bpi
+
+# Pastas de compilação
+Win32/
+Win64/
+Debug/
+Release/
+
+# Arquivos temporários do Delphi
+*.local
+*.identcache
+*.dsk
+*.stat
+
+# Histórico local
+__history/
